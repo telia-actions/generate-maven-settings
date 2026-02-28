@@ -19,7 +19,7 @@
     "@zeit/ncc": "^0.20.5",
     "eslint": "^7.3.0",
     "eslint-plugin-mocha": "^10.2.0",
-    "mocha": "^10.2.0",
+    "mocha": "^10.8.2",
     "mocha-eslint": "^6.0.0"
   },
   "scripts": {
